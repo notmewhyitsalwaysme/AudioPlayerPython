@@ -158,9 +158,9 @@ class MainWindow(QtWidgets.QMainWindow, mainUI.Ui_MainWindow, QDialog):
 	def wind_up_track(self, value):
 		mixer.music.set_pos(value)
 
-# pls, write it
+# pls, kill me
 class FileWindow(QtWidgets.QMainWindow,QDialog):
-	pass
+	print("ABOBA")
 
 
 if __name__ == '__main__':
